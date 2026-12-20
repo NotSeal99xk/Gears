@@ -1,4 +1,3 @@
---@ArceusMetadata:OnAmITwnMCUUXjByOwNfMHZAY1VmDUc8YXUGcHgUCwhaBkgaZ0BDRQcQPF1nCgt2Q0QLR3BkSEZoFyAjKAwWZkJSEU11WEEoNzQgMXFlZgFdfGRkQgFjZVZjBSZAGDYkZQkyaR1OAA1FShp6Vw8BB1VHDHwDWX0SRFhPZXlYATdQNwctR0B3QUAAAmlNBnNgb2cwPj4+WkZxcnEJGnYyGzcLJkYZLTNlCT05AFxFSwQCXSoWX1kMQE8IcgkPe0RBDkB2KA==
 -- ==========================================
 -- DUSCK | GEARS MENU
 -- English · 2-column grid · 3D per gear · Toggles
